@@ -3431,3 +3431,14 @@ timestamp,line_id,line_name,status,severity,is_disrupted
 2026-12-17T16:16:02.830482+00:00,piccadilly,Piccadilly,Good Service,10,0
 2026-12-17T16:16:02.830482+00:00,victoria,Victoria,Good Service,10,0
 2026-12-17T16:16:02.830482+00:00,waterloo-city,Waterloo & City,Good Service,10,0
+2026-12-17T20:56:10.061318+00:00,bakerloo,Bakerloo,Severe Delays,6,1
+2026-12-17T20:56:10.061318+00:00,central,Central,Good Service,10,0
+2026-12-17T20:56:10.061318+00:00,circle,Circle,Good Service,10,0
+2026-12-17T20:56:10.061318+00:00,district,District,Good Service,10,0
+2026-12-17T20:56:10.061318+00:00,hammersmith-city,Hammersmith & City,Good Service,10,0
+2026-12-17T20:56:10.061318+00:00,jubilee,Jubilee,Good Service,10,0
+2026-12-17T20:56:10.061318+00:00,metropolitan,Metropolitan,Good Service,10,0
+2026-12-17T20:56:10.061318+00:00,northern,Northern,Minor Delays,9,1
+2026-12-17T20:56:10.061318+00:00,piccadilly,Piccadilly,Good Service,10,0
+2026-12-17T20:56:10.061318+00:00,victoria,Victoria,Good Service,10,0
+2026-12-17T20:56:10.061318+00:00,waterloo-city,Waterloo & City,Good Service,10,0
