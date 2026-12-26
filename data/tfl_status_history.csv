@@ -3816,3 +3816,14 @@ timestamp,line_id,line_name,status,severity,is_disrupted
 2026-12-25T22:27:49.650185+00:00,piccadilly,Piccadilly,Planned Closure,4,1
 2026-12-25T22:27:49.650185+00:00,victoria,Victoria,Planned Closure,4,1
 2026-12-25T22:27:49.650185+00:00,waterloo-city,Waterloo & City,Planned Closure,4,1
+2026-12-26T02:45:15.041091+00:00,bakerloo,Bakerloo,Service Closed,20,1
+2026-12-26T02:45:15.041091+00:00,central,Central,Service Closed,20,1
+2026-12-26T02:45:15.041091+00:00,circle,Circle,Service Closed,20,1
+2026-12-26T02:45:15.041091+00:00,district,District,Service Closed,20,1
+2026-12-26T02:45:15.041091+00:00,hammersmith-city,Hammersmith & City,Service Closed,20,1
+2026-12-26T02:45:15.041091+00:00,jubilee,Jubilee,Service Closed,20,1
+2026-12-26T02:45:15.041091+00:00,metropolitan,Metropolitan,Service Closed,20,1
+2026-12-26T02:45:15.041091+00:00,northern,Northern,Service Closed,20,1
+2026-12-26T02:45:15.041091+00:00,piccadilly,Piccadilly,Service Closed,20,1
+2026-12-26T02:45:15.041091+00:00,victoria,Victoria,Service Closed,20,1
+2026-12-26T02:45:15.041091+00:00,waterloo-city,Waterloo & City,Service Closed,20,1
